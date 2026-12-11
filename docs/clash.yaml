@@ -7,7 +7,7 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v7
-generated-at: '2026-12-11T04:07:40.272572+00:00'
+generated-at: '2026-12-11T21:10:39.484284+00:00'
 proxies:
 - name: 🇭🇰 香港 | HKG 3
   server: 8.210.92.38
@@ -155,19 +155,6 @@ proxies:
     host: t4.w-9.de5.net
     mode: auto
   udp: true
-- name: 🇺🇸 美国 | USA 16
-  server: 8cc3e3t.us12.safetunn.shop
-  port: 443
-  type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
-    short-id: 0fce982486ad9e62
-  servername: 8cc3e3t.us12.safetunn.shop
-  client-fingerprint: firefox
-  network: tcp
 - name: 🇺🇸 美国 | USA 25
   server: r0.w-8.de5.net
   port: 443
@@ -216,14 +203,19 @@ proxies:
     host: q6.w-9.de5.net
     mode: auto
   udp: true
-- name: 🇺🇸 美国 | USA 3
-  server: 173.249.207.119
+- name: 🇺🇸 美国 | USA 16
+  server: 8cc3e3t.us12.safetunn.shop
   port: 443
-  type: hysteria2
-  password: eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4
-  auth: eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4
-  sni: cfg.summerleaf.me
-  skip-cert-verify: true
+  type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: 0fce982486ad9e62
+  servername: 8cc3e3t.us12.safetunn.shop
+  client-fingerprint: firefox
+  network: tcp
 - name: 🇺🇸 美国 | USA 34
   server: g7.c0-8.ccwu.cc
   port: 443
@@ -256,6 +248,14 @@ proxies:
     host: y4.xxd-6.ccwu.cc
     mode: auto
   udp: true
+- name: 🇺🇸 美国 | USA 3
+  server: 173.249.207.119
+  port: 443
+  type: hysteria2
+  password: eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4
+  auth: eed27b90bb03e8109a86930a70a718b9d4c04cabcc0bf1a4
+  sni: cfg.summerleaf.me
+  skip-cert-verify: true
 - name: 🇺🇸 美国 | USA 4
   server: s0.taiwan-3.ccwu.cc
   port: 443
@@ -705,13 +705,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇮🇹 意大利 | ITA 3
-  server: 202.50.253.72
-  port: 19999
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  udp: true
 - name: 🇳🇱 荷兰 | NLD 5
   server: 196.240.6.121
   port: 443
@@ -727,6 +720,13 @@ proxies:
     path: /
     mode: auto
   udp: true
+- name: 🇮🇹 意大利 | ITA 3
+  server: 202.50.253.72
+  port: 19999
+  type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  udp: true
 proxy-groups:
 - name: AUTO-FAST
   type: url-test
@@ -741,13 +741,13 @@ proxy-groups:
   - 🇺🇸 美国 | USA 8
   - 🇺🇸 美国 | USA 33
   - 🇺🇸 美国 | USA 31
-  - 🇺🇸 美国 | USA 16
   - 🇺🇸 美国 | USA 25
   - 🇺🇸 美国 | USA 40
   - 🇺🇸 美国 | USA 24
-  - 🇺🇸 美国 | USA 3
+  - 🇺🇸 美国 | USA 16
   - 🇺🇸 美国 | USA 34
   - 🇺🇸 美国 | USA 6
+  - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA 36
@@ -782,8 +782,8 @@ proxy-groups:
   - 🇳🇱 荷兰 | NLD 3
   - ❓未知丨yoyapai.com
   - 🇮🇹IT意大利丨yoyapai.com (7)
-  - 🇮🇹 意大利 | ITA 3
   - 🇳🇱 荷兰 | NLD 5
+  - 🇮🇹 意大利 | ITA 3
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: HK-POOL
@@ -809,13 +809,13 @@ proxy-groups:
   - 🇺🇸 美国 | USA 8
   - 🇺🇸 美国 | USA 33
   - 🇺🇸 美国 | USA 31
-  - 🇺🇸 美国 | USA 16
   - 🇺🇸 美国 | USA 25
   - 🇺🇸 美国 | USA 40
   - 🇺🇸 美国 | USA 24
-  - 🇺🇸 美国 | USA 3
+  - 🇺🇸 美国 | USA 16
   - 🇺🇸 美国 | USA 34
   - 🇺🇸 美国 | USA 6
+  - 🇺🇸 美国 | USA 3
   - 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA 36
@@ -837,16 +837,16 @@ proxy-groups:
 - name: AI-POOL
   type: url-test
   proxies:
-  - 🇺🇸 美国 | USA 3
-  - 🇺🇸 美国 | USA 30
-  - ❓未知丨yoyapai.com
-  - 🇮🇹IT意大利丨yoyapai.com (7)
-  - 🇮🇹 意大利 | ITA 2
-  - 🇮🇹IT意大利丨yoyapai.com (2)
-  - ❓未知丨yoyapai.com (5)
+  - 🇭🇰 香港 | HKG 3
+  - 🇭🇰 香港 | HKG
   - 🇯🇵JP日本丨yoyapai.com (4)
-  - 🇮🇹 意大利 | ITA 4
-  - 🇮🇹 意大利 | ITA 5
+  - 🇺🇸 美国 | USA 30
+  - 🇺🇸 美国 | USA 37
+  - 🇺🇸 美国 | USA 20
+  - 🇺🇸 美国 | USA 21
+  - 🇺🇸 美国 | USA 8
+  - 🇺🇸 美国 | USA 33
+  - 🇺🇸 美国 | USA 31
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: FALLBACK
