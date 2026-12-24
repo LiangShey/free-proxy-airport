@@ -7,16 +7,8 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v7
-generated-at: '2026-12-23T20:03:08.031230+00:00'
+generated-at: '2026-12-24T00:34:48.475738+00:00'
 proxies:
-- name: 🇭🇰 香港 | HKG
-  server: 152.175.12.244
-  port: 55619
-  type: trojan
-  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
-  sni: www.biliimg.com
-  skip-cert-verify: true
-  udp: true
 - type: ss
   name: 🇯🇵JP日本丨yoyapai.com (4)
   server: 47.91.15.175
@@ -50,36 +42,37 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇺🇸 美国 | USA 3
-  server: 31.58.191.140
-  port: 8443
-  type: vless
-  uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
-  tls: true
-  reality-opts:
-    public-key: X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc
-    short-id: 75add29ad308a69f
-  servername: aws.amazon.com
-  client-fingerprint: firefox
-  network: tcp
+- type: vless
+  name: 🇺🇸US美國丨yoyapai.com (10)
+  server: 185.193.29.123
+  port: 443
+  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
   udp: true
-- name: 🇺🇸 美国 | USA 5
-  server: us1.relaysurf.icu
-  port: 8443
-  type: vless
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
   tls: true
-  alpn:
-  - h2
-  - http/1.1
-  servername: us1.relaysurf.icu
+  servername: notls.lukongtou.eu.org
+  sni: notls.lukongtou.eu.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: notls.lukongtou.eu.org
+- type: vless
+  name: 🇺🇸US美国丨yoyapai.com (5)
+  server: 188.164.248.110
+  port: 443
+  uuid: 13134515-adc7-404b-8d2a-f9ad99e8dcbd
+  udp: true
+  tls: true
+  servername: imanvipreserved.pages.dev
+  sni: imanvipreserved.pages.dev
+  skip-cert-verify: false
   client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    host: us1.relaysurf.icu
-    mode: packet-up
-  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: imanvipreserved.pages.dev
 - name: 🇺🇸 美国 | USA
   server: 137.175.82.41
   port: 20022
@@ -105,7 +98,7 @@ proxies:
   sni: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇩🇪 德国 | DEU 2
-  server: 170.62.194.103
+  server: 170.62.194.104
   port: 443
   type: vless
   uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
@@ -115,15 +108,8 @@ proxies:
     public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
     short-id: eb3f70d5c2adb308
   servername: anytype.io
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: tcp
-- name: 🇫🇷 法国 | FRA 5
-  server: 152.175.12.244
-  port: 55619
-  type: trojan
-  password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
-  sni: www.biliimg.com
-  skip-cert-verify: true
   udp: true
 - type: ss
   name: ❓未知丨yoyapai.com (11)
@@ -150,6 +136,14 @@ proxies:
   sni: www.biliimg.com
   skip-cert-verify: true
   udp: true
+- name: 🇳🇬 尼日利亚 | NGA
+  server: 152.175.12.244
+  port: 55619
+  type: trojan
+  password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
+  sni: www.biliimg.com
+  skip-cert-verify: true
+  udp: true
 - type: ss
   name: ❓未知丨yoyapai.com (12)
   server: 202.50.253.54
@@ -159,14 +153,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇳🇬 尼日利亚 | NGA
-  server: 152.175.12.244
-  port: 55619
-  type: trojan
-  password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
-  sni: www.biliimg.com
-  skip-cert-verify: true
-  udp: true
 - type: ss
   name: 🇩🇪DE德国丨yoyapai.com (6)
   server: 202.50.253.72
@@ -192,19 +178,21 @@ proxies:
     public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
     short-id: eb3f70d5c2adb308
 - name: 🇩🇪 德国 | DEU 7
-  server: leviko-de3481.shopingggg.ir
-  port: 443
+  server: fi2.relayhub.icu
+  port: 8443
   type: vless
-  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
   tls: true
-  packet-encoding: xudp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
-    short-id: eb3f70d5c2adb308
-  servername: anytype.io
+  alpn:
+  - h2
+  - http/1.1
+  servername: fi2.relayhub.icu
   client-fingerprint: chrome
-  network: tcp
+  network: xhttp
+  xhttp-opts:
+    path: /connect
+    host: fi2.relayhub.icu
+    mode: packet-up
   udp: true
 - name: 🇮🇹 意大利 | ITA 2
   server: 202.50.253.70
@@ -238,19 +226,17 @@ proxies:
   tls: false
   skip-cert-verify: false
 - name: 🇳🇱 荷兰 | NLD
-  server: 212.2.34.190
+  server: 201.34.142.108
   port: 443
   type: vless
-  uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
   tls: true
-  packet-encoding: xudp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
-    short-id: 9efb5271d6c5a1c1
-  servername: 3f5607t.nl16.dunmore.icu
-  client-fingerprint: firefox
-  network: tcp
+  servername: 201.34.142.108
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /assets/nlrelay01/
+    mode: auto
   udp: true
 - name: 🇺🇦 乌克兰 | UKR
   server: 152.175.12.244
@@ -270,11 +256,12 @@ proxies:
   tls: false
   skip-cert-verify: false
 - name: 🇩🇪 德国 | DEU 3
-  server: 170.62.194.104
+  server: leviko-de3481.shopingggg.ir
   port: 443
   type: vless
   uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
   tls: true
+  packet-encoding: xudp
   flow: xtls-rprx-vision
   reality-opts:
     public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
@@ -283,6 +270,21 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
+- type: vless
+  name: 🇨🇦CA加拿大丨yoyapai.com (14)
+  server: 104.21.70.21
+  port: 8080
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  udp: true
+  tls: false
+  servername: xstack.mahanfixe.workers.dev
+  sni: xstack.mahanfixe.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /xiron
+    headers:
+      Host: xstack.mahanfixe.workers.dev
 - name: 🇹🇷 土耳其 | TUR
   server: 152.175.12.244
   port: 55619
@@ -291,22 +293,36 @@ proxies:
   sni: www.biliimg.com
   skip-cert-verify: true
   udp: true
-- name: 🇩🇪 德国 | DEU 5
-  server: r8.pythonmakemigreat.wiki
-  port: 443
-  type: vless
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+- type: vless
+  name: ❓未知丨yoyapai.com (52)
+  server: 104.17.136.102
+  port: 2087
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
   tls: true
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-  servername: cdn.study.golangwikito.cfd
-  client-fingerprint: ios
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: rezanoori4295.pages.dev
+- name: 🇩🇪 德国 | DEU 5
+  server: de1.relaysurf.icu
+  port: 8443
+  type: vless
+  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: de1.relaysurf.icu
+  client-fingerprint: chrome
   network: xhttp
   xhttp-opts:
-    path: /
-    host: cdn.study.golangwikito.cfd
+    path: /connect
+    host: de1.relaysurf.icu
     mode: packet-up
-    x-padding-bytes: 100-500
   udp: true
 - name: 🇦🇺 澳大利亚 | AUS
   server: 152.175.12.244
@@ -316,15 +332,6 @@ proxies:
   sni: www.biliimg.com
   skip-cert-verify: true
   udp: true
-- type: ss
-  name: ❓未知丨yoyapai.com (25)
-  server: 202.50.253.99
-  port: 19999
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  cipher: aes-256-gcm
-  udp: true
-  tls: false
-  skip-cert-verify: false
 - type: vless
   name: 🇪🇸ES西班牙丨yoyapai.com
   server: 196.196.148.85
@@ -352,22 +359,36 @@ proxies:
     path: /connect
     mode: packet-up
   udp: true
+- name: 🇩🇪 德国 | DEU 6
+  server: de3.relaysurf.icu
+  port: 8443
+  type: vless
+  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
+  tls: true
+  alpn:
+  - h2
+  - http/1.1
+  servername: de3.relaysurf.icu
+  client-fingerprint: chrome
+  network: xhttp
+  xhttp-opts:
+    path: /connect
+    host: de3.relaysurf.icu
+    mode: packet-up
+  udp: true
+- type: ss
+  name: ❓未知丨yoyapai.com (25)
+  server: 202.50.253.99
+  port: 19999
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  cipher: aes-256-gcm
+  udp: true
+  tls: false
+  skip-cert-verify: false
 - type: vmess
   name: 🇮🇹IT意大利
   server: 202.50.253.141
   port: 11371
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  cipher: auto
-  alterId: 0
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-  sni: xmfhlpy.com
-  skip-cert-verify: false
-- type: vmess
-  name: 🇨🇦CA加拿大
-  server: 178.93.212.8
-  port: 1270
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   cipher: auto
   alterId: 0
@@ -383,8 +404,8 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   udp: true
-- name: 🇩🇪 德国 | DEU 11
-  server: fi2.relayhub.icu
+- name: 🇩🇪 德国 | DEU 8
+  server: fi1.relaysurf.icu
   port: 8443
   type: vless
   uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
@@ -392,14 +413,26 @@ proxies:
   alpn:
   - h2
   - http/1.1
-  servername: fi2.relayhub.icu
+  servername: fi1.relaysurf.icu
   client-fingerprint: chrome
   network: xhttp
   xhttp-opts:
     path: /connect
-    host: fi2.relayhub.icu
+    host: fi1.relaysurf.icu
     mode: packet-up
   udp: true
+- type: vmess
+  name: 🇨🇦CA加拿大
+  server: 178.93.212.8
+  port: 1270
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  cipher: auto
+  alterId: 0
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+  sni: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇵🇱 波兰 | POL 2
   server: pl2.relaysurf.icu
   port: 8443
@@ -417,16 +450,14 @@ proxies:
     host: pl2.relaysurf.icu
     mode: packet-up
   udp: true
-- name: 🇩🇪 德国 | DEU 13
-  server: 151.242.31.105
-  port: 11371
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
+- name: 🇫🇷 法国 | FRA 3
+  server: 152.175.12.244
+  port: 55619
+  type: trojan
+  password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
+  sni: www.biliimg.com
   skip-cert-verify: true
-  servername: xmfhlpy.com
+  udp: true
 - name: 🇮🇹 意大利 | ITA 5
   server: 202.50.253.69
   port: 11371
@@ -438,16 +469,6 @@ proxies:
   skip-cert-verify: true
   servername: xmfhlpy.com
   udp: true
-- name: 🇩🇪 德国 | DEU 14
-  server: 64.204.147.71
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
 - name: 🇸🇪 瑞典 | SWE
   server: 152.175.12.244
   port: 55619
@@ -465,24 +486,6 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇩🇪 德国 | DEU 4
-  server: kx7.pythonmakemigreat.wiki
-  port: 8443
-  type: vless
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  tls: true
-  reality-opts:
-    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
-    short-id: 40a4b9403abe554c
-  servername: cdn.study.golangwikito.cfd
-  client-fingerprint: safari
-  network: xhttp
-  xhttp-opts:
-    path: /
-    host: cdn.study.golangwikito.cfd
-    mode: packet-up
-    x-padding-bytes: 100-500
-  udp: true
 - type: ss
   name: ❓未知丨yoyapai.com (13)
   server: 202.50.253.36
@@ -512,33 +515,62 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
-- name: 🇩🇪 德国 | DEU 9
-  server: de1.relaysurf.icu
-  port: 8443
-  type: vless
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-  tls: true
-  alpn:
-  - h2
-  - http/1.1
-  servername: de1.relaysurf.icu
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    host: de1.relaysurf.icu
-    mode: packet-up
-  udp: true
-- name: 🇳🇱 荷兰 | NLD 2
-  server: 152.175.12.244
-  port: 55619
-  type: trojan
-  password: 8593e577-fcb1-482d-8f36-33ce460f6ed9
-  sni: www.biliimg.com
-  skip-cert-verify: true
-  udp: true
-- name: 🇩🇪 德国 | DEU
+- name: 🇹🇭 泰国 | THA
   server: 170.62.194.102
+  port: 443
+  type: vless
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 1hvOFOrLi0wFaffJzd_0VnH6XVQybLcCqDd_vatXM1A
+    short-id: eb3f70d5c2adb308
+  servername: anytype.io
+  client-fingerprint: firefox
+  network: tcp
+- name: 🇩🇪 德国 | DEU 9
+  server: 151.242.31.105
+  port: 11371
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
+- name: 🇳🇱 荷兰 | NLD 2
+  server: 212.2.34.190
+  port: 443
+  type: vless
+  uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
+  tls: true
+  packet-encoding: xudp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
+    short-id: 9efb5271d6c5a1c1
+  servername: 3f5607t.nl16.dunmore.icu
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- type: vless
+  name: ❓未知丨yoyapai.com (59)
+  server: 172.67.74.177
+  port: 2083
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  udp: true
+  tls: true
+  servername: edge.yzkvm.top
+  sni: edge.yzkvm.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: edge.yzkvm.top
+- name: 🇩🇪 德国 | DEU
+  server: 170.62.194.103
   port: 443
   type: vless
   uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
@@ -559,20 +591,24 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇲🇽 墨西哥 | MEX
-  server: 178.93.231.7
-  port: 52014
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: random
-  network: tcp
+- type: vless
+  name: ❓未知丨yoyapai.com
+  server: 104.26.0.1
+  port: 443
+  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
   udp: true
+  tls: true
+  servername: ezaccess-project-f62c30.pages.dev
+  sni: ezaccess-project-f62c30.pages.dev
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+    headers:
+      Host: ezaccess-project-f62c30.pages.dev
 - name: 🇫🇷 法国 | FRA 2
   server: 195.154.44.227
   port: 55668
@@ -584,6 +620,14 @@ proxies:
   skip-cert-verify: true
   alpn:
   - h3
+- name: 🇳🇱 荷兰 | NLD 3
+  server: 152.175.12.244
+  port: 55619
+  type: trojan
+  password: 8593e577-fcb1-482d-8f36-33ce460f6ed9
+  sni: www.biliimg.com
+  skip-cert-verify: true
+  udp: true
 - name: 🇳🇴 挪威 | NOR
   server: 152.175.12.244
   port: 55619
@@ -617,23 +661,6 @@ proxies:
   sni: www.biliimg.com
   skip-cert-verify: true
   udp: true
-- name: 🇩🇪 德国 | DEU 12
-  server: fi1.relaysurf.icu
-  port: 8443
-  type: vless
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-  tls: true
-  alpn:
-  - h2
-  - http/1.1
-  servername: fi1.relaysurf.icu
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    host: fi1.relaysurf.icu
-    mode: packet-up
-  udp: true
 - name: 🇮🇹 意大利 | ITA 3
   server: 202.50.253.97
   port: 52014
@@ -661,22 +688,15 @@ proxies:
   sni: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇩🇪 德国 | DEU 10
-  server: de3.relaysurf.icu
-  port: 8443
-  type: vless
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
+  server: 64.204.147.71
+  port: 1270
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   tls: true
-  alpn:
-  - h2
-  - http/1.1
-  servername: de3.relaysurf.icu
-  client-fingerprint: chrome
-  network: xhttp
-  xhttp-opts:
-    path: /connect
-    host: de3.relaysurf.icu
-    mode: packet-up
-  udp: true
+  skip-cert-verify: true
+  servername: xmfhlpy.com
 - name: 🇪🇸 西班牙 | ESP
   server: 152.175.12.244
   port: 55619
@@ -689,21 +709,19 @@ proxy-groups:
 - name: AUTO-FAST
   type: url-test
   proxies:
-  - 🇭🇰 香港 | HKG
   - 🇯🇵JP日本丨yoyapai.com (4)
   - 🇺🇸US美国
   - 🇺🇸US美国 (4)
-  - 🇺🇸 美国 | USA 3
-  - 🇺🇸 美国 | USA 5
+  - 🇺🇸US美國丨yoyapai.com (10)
+  - 🇺🇸US美国丨yoyapai.com (5)
   - 🇺🇸 美国 | USA
   - 🇺🇸US美国 (2)
   - 🇩🇪 德国 | DEU 2
-  - 🇫🇷 法国 | FRA 5
   - ❓未知丨yoyapai.com (11)
   - 🇮🇳 印度 | IND
   - 🇧🇪 比利时 | BEL
-  - ❓未知丨yoyapai.com (12)
   - 🇳🇬 尼日利亚 | NGA
+  - ❓未知丨yoyapai.com (12)
   - 🇩🇪DE德国丨yoyapai.com (6)
   - 🇩🇪DE德国丨yoyapai.com
   - 🇩🇪 德国 | DEU 7
@@ -714,37 +732,40 @@ proxy-groups:
   - 🇺🇦 乌克兰 | UKR
   - 🇮🇹IT意大利丨yoyapai.com (6)
   - 🇩🇪 德国 | DEU 3
+  - 🇨🇦CA加拿大丨yoyapai.com (14)
   - 🇹🇷 土耳其 | TUR
+  - ❓未知丨yoyapai.com (52)
   - 🇩🇪 德国 | DEU 5
   - 🇦🇺 澳大利亚 | AUS
-  - ❓未知丨yoyapai.com (25)
   - 🇪🇸ES西班牙丨yoyapai.com
   - 🇵🇱 波兰 | POL
+  - 🇩🇪 德国 | DEU 6
+  - ❓未知丨yoyapai.com (25)
   - 🇮🇹IT意大利
-  - 🇨🇦CA加拿大
   - 🇮🇹 意大利 | ITA
-  - 🇩🇪 德国 | DEU 11
+  - 🇩🇪 德国 | DEU 8
+  - 🇨🇦CA加拿大
   - 🇵🇱 波兰 | POL 2
-  - 🇩🇪 德国 | DEU 13
+  - 🇫🇷 法国 | FRA 3
   - 🇮🇹 意大利 | ITA 5
-  - 🇩🇪 德国 | DEU 14
   - 🇸🇪 瑞典 | SWE
   - 🇮🇹IT意大利丨yoyapai.com (2)
-  - 🇩🇪 德国 | DEU 4
   - ❓未知丨yoyapai.com (13)
   - 🇦🇪 阿联酋 | ARE
   - 🇫🇷 法国 | FRA
+  - 🇹🇭 泰国 | THA
   - 🇩🇪 德国 | DEU 9
   - 🇳🇱 荷兰 | NLD 2
+  - ❓未知丨yoyapai.com (59)
   - 🇩🇪 德国 | DEU
   - ❓未知丨yoyapai.com (17)
-  - 🇲🇽 墨西哥 | MEX
+  - ❓未知丨yoyapai.com
   - 🇫🇷 法国 | FRA 2
+  - 🇳🇱 荷兰 | NLD 3
   - 🇳🇴 挪威 | NOR
   - ❓未知丨yoyapai.com (24)
   - 🇵🇱 波兰 | POL 3
   - 🇬🇧 英国 | GBR
-  - 🇩🇪 德国 | DEU 12
   - 🇮🇹 意大利 | ITA 3
   - 🇪🇸ES西班牙
   - 🇩🇪 德国 | DEU 10
@@ -754,7 +775,11 @@ proxy-groups:
 - name: HK-POOL
   type: url-test
   proxies:
-  - 🇭🇰 香港 | HKG
+  - 🇯🇵JP日本丨yoyapai.com (4)
+  - 🇺🇸US美国
+  - 🇺🇸US美国 (4)
+  - 🇺🇸US美國丨yoyapai.com (10)
+  - 🇺🇸US美国丨yoyapai.com (5)
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: JP-POOL
@@ -768,8 +793,8 @@ proxy-groups:
   proxies:
   - 🇺🇸US美国
   - 🇺🇸US美国 (4)
-  - 🇺🇸 美国 | USA 3
-  - 🇺🇸 美国 | USA 5
+  - 🇺🇸US美國丨yoyapai.com (10)
+  - 🇺🇸US美国丨yoyapai.com (5)
   - 🇺🇸 美国 | USA
   - 🇺🇸US美国 (2)
   url: http://www.gstatic.com/generate_204
@@ -777,18 +802,18 @@ proxy-groups:
 - name: AI-POOL
   type: url-test
   proxies:
+  - 🇺🇸US美國丨yoyapai.com (10)
+  - ❓未知丨yoyapai.com
+  - ❓未知丨yoyapai.com (52)
   - 🇨🇦CA加拿大
-  - 🇺🇸 美国 | USA 5
-  - 🇺🇸US美国 (4)
-  - 🇺🇸US美国
   - 🇺🇸US美国 (2)
-  - 🇮🇹IT意大利丨yoyapai.com (6)
-  - ❓未知丨yoyapai.com (25)
-  - 🇮🇹IT意大利丨yoyapai.com (3)
-  - 🇮🇹IT意大利丨yoyapai.com (2)
-  - 🇩🇪DE德国丨yoyapai.com (6)
+  - ❓未知丨yoyapai.com (59)
+  - 🇺🇸US美国丨yoyapai.com (5)
+  - 🇺🇸US美国
+  - 🇺🇸US美国 (4)
   - 🇮🇹 意大利 | ITA
-  - ❓未知丨yoyapai.com (24)
+  - ❓未知丨yoyapai.com (17)
+  - 🇯🇵JP日本丨yoyapai.com (4)
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: FALLBACK
