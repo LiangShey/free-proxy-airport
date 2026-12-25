@@ -7,7 +7,7 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v7
-generated-at: '2026-12-25T19:59:10.935512+00:00'
+generated-at: '2026-12-25T23:42:34.730189+00:00'
 proxies:
 - type: vmess
   name: 🇺🇸US美国
