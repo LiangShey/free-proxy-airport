@@ -7,7 +7,7 @@ unified-delay: true
 tcp-concurrent: true
 global-client-fingerprint: chrome
 generated-by: free-proxy-airport-v7
-generated-at: '2027-01-01T19:14:24.196690+00:00'
+generated-at: '2027-01-02T00:51:50.694800+00:00'
 proxies:
 - name: 🇸🇬 新加坡 | SGP 3
   server: 18.136.202.250
@@ -50,19 +50,21 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
-- name: 🇸🇬 新加坡 | SGP 2
-  server: sg-sg-003.superfast-vpn.com
+- name: 🇯🇵 日本 | JPN
+  server: 35.78.169.69
   port: 443
   type: vless
-  uuid: 8673eeae-6eb2-4161-bc64-eae476d74990
+  uuid: 0e32ff3b-6d67-45da-8846-2331f05b2bb8
   tls: true
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: _Vh-CYHiog3kK0YFRlSAn3pqbZxzT2UMaEfdpzafhHY
-    short-id: 2a51b55c
-  servername: www.googletagmanager.com
+  alpn:
+  - http/1.1
+  servername: magic-c1j.pages.dev
   client-fingerprint: chrome
-  network: tcp
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: magic-c1j.pages.dev
   udp: true
 - type: vmess
   name: 🇺🇸US美国
@@ -76,17 +78,6 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇺🇸 美国 | USA 11
-  server: 38.91.100.217
-  port: 1270
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  skip-cert-verify: true
-  servername: xmfhlpy.com
-  udp: true
 - type: vmess
   name: 🇺🇸US美国 (4)
   server: 158.173.4.208
@@ -99,6 +90,67 @@ proxies:
   servername: xmfhlpy.com
   sni: xmfhlpy.com
   skip-cert-verify: false
+- type: vless
+  name: 🇺🇸US美國丨yoyapai.com (10)
+  server: 185.193.29.123
+  port: 443
+  uuid: 1d16c6e0-1bbe-435b-b661-90043fee999c
+  udp: true
+  tls: true
+  servername: notls.lukongtou.eu.org
+  sni: notls.lukongtou.eu.org
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: Telegram-WangCai2🇨🇳
+    headers:
+      Host: notls.lukongtou.eu.org
+- name: 🇺🇸 美国 | USA 9
+  server: 104.17.139.129
+  port: 443
+  type: vless
+  uuid: 0e32ff3b-6d67-45da-8846-2331f05b2bb8
+  tls: true
+  alpn:
+  - http/1.1
+  servername: magic-c1j.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: magic-c1j.pages.dev
+  udp: true
+- type: vless
+  name: 🇺🇸US美国丨yoyapai.com (5)
+  server: 188.164.248.110
+  port: 443
+  uuid: 13134515-adc7-404b-8d2a-f9ad99e8dcbd
+  udp: true
+  tls: true
+  servername: imanvipreserved.pages.dev
+  sni: imanvipreserved.pages.dev
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: imanvipreserved.pages.dev
+- name: 🇺🇸 美国 | USA 7
+  server: 172.66.0.1
+  port: 443
+  type: vless
+  uuid: fa2031da-273e-40da-8a06-54ab1f2b182e
+  tls: true
+  servername: jlq1991.pages.dev
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /?ed=2048
+    headers:
+      Host: jlq1991.pages.dev
+  udp: true
 - name: 🇺🇸 美国 | USA 4
   server: 137.175.82.41
   port: 25673
@@ -221,17 +273,18 @@ proxies:
   alpn:
   - h3
   udp: true
-- name: 🇩🇪 德国 | DEU 2
-  server: static5.cnavippanel.com
-  port: 6655
+- name: 🇸🇦 SA_259
+  server: 130.94.120.81
+  port: 443
   type: vless
-  uuid: 6ca382d7-4d2d-4982-8d1b-4152e5858761
+  uuid: 02889acc-ec94-4529-bb57-1ea9c0c82d92
   tls: true
+  flow: xtls-rprx-vision
   reality-opts:
-    public-key: Tqaj1t2O6IgtkpPSv864aEteMBYI8soPDCYsaJ93BRE
-    short-id: 6ab3373ea7da156f
-  servername: tgju.org
-  client-fingerprint: edge
+    public-key: H9m_8VF9PWF2NTCNCJT38h3zFB5rj0rC33NI56UVQ2w
+    short-id: bab903504066c4ca
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
   network: tcp
   udp: true
 - type: ss
@@ -292,6 +345,63 @@ proxies:
   udp: true
   tls: false
   skip-cert-verify: false
+- name: 🇩🇪 德国 | DEU 3
+  server: 144.31.150.26
+  port: 443
+  type: vless
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: 56cf3d9448b626bf
+  servername: fi-outgress.cdn.msemse.ru
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- type: vless
+  name: 🇨🇦CA加拿大丨yoyapai.com (14)
+  server: 104.21.70.21
+  port: 8080
+  uuid: a8b1d666-d3ba-4b17-90c4-ba7514c74f78
+  udp: true
+  tls: false
+  servername: xstack.mahanfixe.workers.dev
+  sni: xstack.mahanfixe.workers.dev
+  skip-cert-verify: false
+  network: ws
+  ws-opts:
+    path: /xiron
+    headers:
+      Host: xstack.mahanfixe.workers.dev
+- type: vless
+  name: ❓未知丨yoyapai.com (52)
+  server: 104.17.136.102
+  port: 2087
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  udp: true
+  tls: true
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: rezanoori4295.pages.dev
+- name: 🇩🇪 德国 | DEU 5
+  server: 144.31.150.14
+  port: 443
+  type: vless
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  tls: true
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: 56cf3d9448b626bf
+  servername: fi-outgress.cdn.msemse.ru
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
 - type: ss
   name: ❓未知丨yoyapai.com (25)
   server: 202.50.253.99
@@ -389,6 +499,40 @@ proxies:
   tls: true
   skip-cert-verify: true
   servername: xmfhlpy.com
+- type: vless
+  name: ❓未知丨yoyapai.com (59)
+  server: 172.67.74.177
+  port: 2083
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  udp: true
+  tls: true
+  servername: edge.yzkvm.top
+  sni: edge.yzkvm.top
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: edge.yzkvm.top
+- type: vless
+  name: ❓未知丨yoyapai.com
+  server: 104.26.0.1
+  port: 443
+  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
+  udp: true
+  tls: true
+  servername: ezaccess-project-f62c30.pages.dev
+  sni: ezaccess-project-f62c30.pages.dev
+  skip-cert-verify: false
+  alpn:
+  - http/1.1
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /eyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0=
+    headers:
+      Host: ezaccess-project-f62c30.pages.dev
 - type: ss
   name: ❓未知丨yoyapai.com (17)
   server: 202.50.253.18
@@ -448,10 +592,13 @@ proxy-groups:
   - 🇸🇬 新加坡 | SGP 3
   - 🇸🇬 新加坡 | SGP
   - 🇯🇵JP日本丨yoyapai.com (4)
-  - 🇸🇬 新加坡 | SGP 2
+  - 🇯🇵 日本 | JPN
   - 🇺🇸US美国
-  - 🇺🇸 美国 | USA 11
   - 🇺🇸US美国 (4)
+  - 🇺🇸US美國丨yoyapai.com (10)
+  - 🇺🇸 美国 | USA 9
+  - 🇺🇸US美国丨yoyapai.com (5)
+  - 🇺🇸 美国 | USA 7
   - 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA
@@ -462,13 +609,17 @@ proxy-groups:
   - 🇺🇸 美国 | USA 18
   - 🇺🇸US美国 (2)
   - 🇺🇸 美国 | USA 12
-  - 🇩🇪 德国 | DEU 2
+  - 🇸🇦 SA_259
   - ❓未知丨yoyapai.com (11)
   - ❓未知丨yoyapai.com (12)
   - 🇩🇪DE德国丨yoyapai.com (6)
   - 🇮🇹IT意大利丨yoyapai.com (3)
   - 🇳🇱 荷兰 | NLD
   - 🇮🇹IT意大利丨yoyapai.com (6)
+  - 🇩🇪 德国 | DEU 3
+  - 🇨🇦CA加拿大丨yoyapai.com (14)
+  - ❓未知丨yoyapai.com (52)
+  - 🇩🇪 德国 | DEU 5
   - ❓未知丨yoyapai.com (25)
   - 🇵🇱 波兰 | POL
   - 🇮🇹IT意大利
@@ -478,6 +629,8 @@ proxy-groups:
   - 🇧🇷 巴西 | BRA 4
   - ❓未知丨yoyapai.com (13)
   - 🇫🇷 法国 | FRA
+  - ❓未知丨yoyapai.com (59)
+  - ❓未知丨yoyapai.com
   - ❓未知丨yoyapai.com (17)
   - 🇫🇷 法国 | FRA 2
   - ❓未知丨yoyapai.com (24)
@@ -491,7 +644,7 @@ proxy-groups:
   - 🇸🇬 新加坡 | SGP 3
   - 🇸🇬 新加坡 | SGP
   - 🇯🇵JP日本丨yoyapai.com (4)
-  - 🇸🇬 新加坡 | SGP 2
+  - 🇯🇵 日本 | JPN
   - 🇺🇸US美国
   url: http://www.gstatic.com/generate_204
   interval: 120
@@ -499,14 +652,18 @@ proxy-groups:
   type: url-test
   proxies:
   - 🇯🇵JP日本丨yoyapai.com (4)
+  - 🇯🇵 日本 | JPN
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: US-POOL
   type: url-test
   proxies:
   - 🇺🇸US美国
-  - 🇺🇸 美国 | USA 11
   - 🇺🇸US美国 (4)
+  - 🇺🇸US美國丨yoyapai.com (10)
+  - 🇺🇸 美国 | USA 9
+  - 🇺🇸US美国丨yoyapai.com (5)
+  - 🇺🇸 美国 | USA 7
   - 🇺🇸 美国 | USA 4
   - 🇺🇸 美国 | USA 5
   - 🇺🇸 美国 | USA
@@ -522,13 +679,15 @@ proxy-groups:
 - name: AI-POOL
   type: url-test
   proxies:
-  - 🇨🇦CA加拿大
-  - 🇺🇸US美国 (2)
-  - 🇺🇸 美国 | USA 10
-  - 🇺🇸US美国
-  - 🇺🇸 美国 | USA 14
-  - 🇺🇸 美国 | USA 15
+  - 🇺🇸US美國丨yoyapai.com (10)
+  - 🇺🇸US美国丨yoyapai.com (5)
+  - ❓未知丨yoyapai.com
+  - 🇺🇸 美国 | USA 9
+  - ❓未知丨yoyapai.com (52)
+  - ❓未知丨yoyapai.com (59)
   - 🇺🇸US美国 (4)
+  - 🇺🇸 美国 | USA 15
+  - 🇺🇸 美国 | USA 10
   url: http://www.gstatic.com/generate_204
   interval: 120
 - name: FALLBACK
